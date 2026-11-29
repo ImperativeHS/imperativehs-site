@@ -6,6 +6,7 @@ import PageHero from '@/components/sections/PageHero.astro';
 import Button from '@/components/ui/Button.astro';
 import Section from '@/components/ui/Section.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
+import { fullAddress, site } from '@/config/site';
 import { breadcrumbSchema } from '@/lib/seo/structured-data';
 
 const crumbs = [
@@ -16,7 +17,7 @@ const crumbs = [
 
 <BaseLayout
   title="Contact Us"
-  description="Contact Imperative Healthcare Services at 4301 Garden City Dr., Suite 302, Hyattsville, MD 20785. Call (301) 357-4794 or send us a message."
+  description={`Contact Imperative Healthcare Services at ${fullAddress}. Call ${site.phone.display} or send us a message.`}
   jsonLd={[breadcrumbSchema(crumbs)]}
 >
   <PageHero

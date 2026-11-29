@@ -58,7 +58,7 @@ If you’re seeking to improve the health and quality of your relationships, Imp
 
 Whether you’re navigating challenges in your romantic partnership, seeking to improve communication with family members, or looking to cultivate more meaningful friendships, our expert team can provide the guidance, tools, and support you need to nurture the relationships that matter most to you.
 
-To learn more about our relationship-focused services or to schedule an appointment, please don’t hesitate to contact us at **+1 (301) 357-4794** or visit our website at www.imperativehs.com. We look forward to partnering with you on your journey towards relational wellness and mental health.
+To learn more about our relationship-focused services or to schedule an appointment, please don’t hesitate to contact us at **+1 (240) 467-2001** or visit our website at www.imperativehs.com. We look forward to partnering with you on your journey towards relational wellness and mental health.
 
 Remember, healthy relationships are a key ingredient for a fulfilling, vibrant life. By investing in your connections with others and seeking support when needed, you can build the strong, nurturing relationships that will help you thrive in all aspects of your life.
 

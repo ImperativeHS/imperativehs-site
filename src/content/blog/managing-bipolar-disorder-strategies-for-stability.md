@@ -174,7 +174,7 @@ If you or a loved one is living with bipolar disorder, know that you are not alo
 
 Taking the next step can be daunting, but it is also an act of profound courage and self-care. By reaching out for help, you are opening the door to new possibilities for growth, healing, and recovery.
 
-We invite you to contact us today at **+1 (301) 357-4794** or visit our website at www.imperativehs.com to learn more about our bipolar disorder treatment services
+We invite you to contact us today at **+1 (240) 467-2001** or visit our website at www.imperativehs.com to learn more about our bipolar disorder treatment services
 
 and schedule an initial consultation. Our warm and knowledgeable staff will work with you to answer any questions you may have and help you find the right fit for your unique needs and goals.
 

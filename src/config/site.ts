@@ -12,9 +12,9 @@ export const site = {
     'Compassionate outpatient mental health care in Hyattsville, MD: psychiatric evaluations, medication management, therapy, psychiatric rehabilitation (PRP), substance use treatment, and in-home RSA services.',
 
   phone: {
-    display: '(301) 357-4794',
-    href: 'tel:+13013574794',
-    e164: '+1-301-357-4794',
+    display: '(240) 467-2001',
+    href: 'tel:+12404672001',
+    e164: '+1-240-467-2001',
   },
   email: 'info@imperativehs.com',
 
@@ -29,18 +29,18 @@ export const site = {
     'https://www.google.com/maps/search/?api=1&query=4301+Garden+City+Dr+Suite+302+Hyattsville+MD+20785',
 
   hours: [
-    { label: 'Monday – Friday', value: '9:00 am – 7:00 pm' },
+    { label: 'Monday – Friday', value: '9:00 am – 6:00 pm' },
     { label: 'Saturday', value: 'By appointment only' },
     { label: 'Sunday', value: 'Closed' },
   ],
   /** Short two-line version for the header and contact card. */
-  hoursSummary: ['Mon–Fri: 9 am to 7:00 pm', 'Open on Saturdays by appointment only'],
+  hoursSummary: ['Mon–Fri: 9 am to 6:00 pm', 'Open on Saturdays by appointment only'],
   /** Machine-readable hours for structured data (schema.org OpeningHoursSpecification). */
   openingHours: [
     {
       days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
       opens: '09:00',
-      closes: '19:00',
+      closes: '18:00',
     },
   ],
 

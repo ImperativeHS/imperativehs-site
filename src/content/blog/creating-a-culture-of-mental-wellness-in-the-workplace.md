@@ -89,7 +89,7 @@ If you are ready to prioritize the mental wellness of your employees and create 
 
 Our team of experienced mental health professionals is here to provide the expertise, resources, and support you need to build a mentally healthy workplace. Whether you are just starting to explore mental wellness initiatives or looking to enhance your existing efforts, we are here to help.
 
-To learn more about our services and how we can support your organization, please contact us at **+1 (301) 357-4794** or visit our website at www.imperativehs.com. Our knowledgeable staff will be happy to answer your questions, provide more information, and help you get started on the path to a mentally healthy workplace.
+To learn more about our services and how we can support your organization, please contact us at **+1 (240) 467-2001** or visit our website at www.imperativehs.com. Our knowledgeable staff will be happy to answer your questions, provide more information, and help you get started on the path to a mentally healthy workplace.
 
 Remember, investing in the mental wellness of your employees is not only the right thing to do, but it also makes good business sense. By creating a culture of support and prioritizing mental health, you can unlock the full potential of your workforce and build a thriving, successful organization.
 

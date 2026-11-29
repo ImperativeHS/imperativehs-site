@@ -68,7 +68,7 @@ services and evidence-based interventions, we empower clients to develop the ski
 
 If you’re ready to nurture your emotional intelligence and unlock your full potential for personal growth and fulfillment, we invite you to take the first step and reach out to Imperative Healthcare Services. Our compassionate, skilled team is here to support you on your journey towards greater self-awareness, empathy, and emotional regulation.
 
-To learn more about our services or to schedule an appointment, please don’t hesitate to contact us at **+1 (301) 357-4794** or visit our website at www.imperativehs.com. We look forward to partnering with you and helping you cultivate the emotional intelligence skills that will serve you well in all aspects of your life.
+To learn more about our services or to schedule an appointment, please don’t hesitate to contact us at **+1 (240) 467-2001** or visit our website at www.imperativehs.com. We look forward to partnering with you and helping you cultivate the emotional intelligence skills that will serve you well in all aspects of your life.
 
 Remember, developing emotional intelligence is a lifelong journey, but one that is well worth the effort. By investing in your emotional well-being and seeking support when needed, you can build the resilience, self-awareness, and empathy that will enable you to navigate life’s challenges with greater ease and fulfillment.
 

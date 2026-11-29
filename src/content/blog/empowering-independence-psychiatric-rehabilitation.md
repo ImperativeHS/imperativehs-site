@@ -78,6 +78,6 @@ Through a range of services, including skill development, education and employme
 
 If you or a loved one is ready to take the first step on the journey to recovery and empowerment, we invite you to reach out to us today. At IHS, we are committed to providing the expert guidance, compassionate support, and cutting-edge tools you need to achieve your highest potential and thrive in all areas of your life.
 
-Contact us at **+1 (301) 357-4794** or visit www.imperativehs.com to learn more about our Psychiatric Rehabilitation Program and take the first step towards a brighter, more fulfilling future. Together, we can work to break down the barriers of mental illness, unleash your full potential, and build the life you’ve always dreamed of.
+Contact us at **+1 (240) 467-2001** or visit www.imperativehs.com to learn more about our Psychiatric Rehabilitation Program and take the first step towards a brighter, more fulfilling future. Together, we can work to break down the barriers of mental illness, unleash your full potential, and build the life you’ve always dreamed of.
 
 Remember, recovery is possible, and you don’t have to walk this path alone. At IHS, we are here to support you every step of the way, offering help, hope, and healing for the mind, body, and spirit. Let us help you start your journey to independence today.

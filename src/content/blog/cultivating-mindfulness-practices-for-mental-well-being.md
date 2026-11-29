@@ -69,6 +69,6 @@ Cultivating mindfulness is a journey, not a destination. It takes consistent pra
 
 At Imperative Healthcare Services (IHS), we’re dedicated to supporting your mental well-being. Contact us today to schedule a consultation with one of our experienced therapists or inquire about our upcoming mindfulness workshops and groups.
 
-Call us at [+1 (301) 357-4794](tel:+13013574794) or visit our website at [https://www.imperativehs.com](/request-appointment/) to learn more about how we can support you in cultivating mindfulness and enhancing your mental well-being.
+Call us at [+1 (240) 467-2001](tel:+12404672001) or visit our website at [https://www.imperativehs.com](/request-appointment/) to learn more about how we can support you in cultivating mindfulness and enhancing your mental well-being.
 
 Remember, prioritizing your mental health is an investment in your overall happiness and well-being. By incorporating mindfulness practices into your daily routine, you can cultivate a sense of calm, clarity, and focus, allowing you to navigate life’s challenges with greater ease and embrace the present moment with greater appreciation.

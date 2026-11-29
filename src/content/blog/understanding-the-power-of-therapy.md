@@ -64,7 +64,7 @@ If you or a loved one is struggling with mental health challenges, know that you
 
 Taking the first step towards seeking help can be daunting, but it is also an act of courage and self-care. By reaching out for support, you are taking a powerful step towards reclaiming your life and building a brighter future.
 
-At IHS, we make it easy to get started. Simply give us a call at +1 (301) 357-4794 or visit our website at www.imperativehs.com to learn more about our services and schedule a consultation. Our friendly and knowledgeable staff will work with you to answer any questions you may have and help you find the right fit for your needs.
+At IHS, we make it easy to get started. Simply give us a call at +1 (240) 467-2001 or visit our website at www.imperativehs.com to learn more about our services and schedule a consultation. Our friendly and knowledgeable staff will work with you to answer any questions you may have and help you find the right fit for your needs.
 
 ## Conclusion
 
@@ -72,6 +72,6 @@ At Imperative Healthcare Services, we are passionate about empowering individual
 
 We believe that everyone deserves access to quality mental health care, and we are dedicated to breaking down barriers and creating a safe, welcoming space where individuals can receive the support they need to thrive.
 
-If you are ready to take the first step towards a brighter future, we invite you to contact us today at +1 (301) 357-4794 or visit www.imperativehs.com to learn more about how we can support you on your path to mental wellness.
+If you are ready to take the first step towards a brighter future, we invite you to contact us today at +1 (240) 467-2001 or visit www.imperativehs.com to learn more about how we can support you on your path to mental wellness.
 
 Remember, you are not alone, and help is available. At Imperative Healthcare Services, we are here to walk alongside you every step of the way.

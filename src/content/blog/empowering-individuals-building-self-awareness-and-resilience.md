@@ -128,6 +128,6 @@ Our comprehensive approach, which includes evidence-based therapies, skill-build
 
 Whether you are seeking to overcome a specific mental health challenge, navigate a difficult life transition, or simply optimize your overall well-being, we are here to support you every step of the way. Our compassionate and skilled clinicians are committed to providing the personalized care and guidance you need to unlock your full potential and lead a fulfilling, resilient life.
 
-If you are ready to take the first step on your journey to greater self-awareness and resilience, we invite you to contact us today at [**+1 (301) 357-4794**](tel:+13013574794) or visit our website at [www.imperativehs.com](/request-appointment/). Together, we can work to build the inner strength, adaptability, and positive mindset that will serve you well in all aspects of your life.
+If you are ready to take the first step on your journey to greater self-awareness and resilience, we invite you to contact us today at [**+1 (240) 467-2001**](tel:+12404672001) or visit our website at [www.imperativehs.com](/request-appointment/). Together, we can work to build the inner strength, adaptability, and positive mindset that will serve you well in all aspects of your life.
 
 At IHS, we believe that every individual has the capacity for growth and change, and we are honored to be a part of your journey towards mental wellness and personal empowerment. Let us help you build the self-awareness and resilience you need to thrive – contact us today to get started.

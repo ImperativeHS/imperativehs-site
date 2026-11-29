@@ -16,6 +16,8 @@ export default defineConfig({
   adapter: cloudflare({ imageService: 'compile', prerenderEnvironment: 'node' }),
   // No server sessions are used; this also stops the adapter from requiring a KV namespace.
   session: false,
+  // No code blocks on this site; Shiki's inline styles would also conflict with the CSP.
+  markdown: { syntaxHighlight: false },
   // Load pages in the background when a link is hovered or scrolls into view, so clicks feel instant.
   prefetch: { prefetchAll: true, defaultStrategy: 'viewport' },
   security: {

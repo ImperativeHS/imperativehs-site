@@ -146,6 +146,6 @@ If you or a loved one is struggling with substance abuse, we encourage you to re
 
 non-judgmental environment where individuals and families can feel heard, understood, and supported on their journey toward healing.
 
-Contact us today at **+1 (301) 357-4794** or visit our website at www.imperativehs.com to learn more about our services and take the first step toward a brighter, more hopeful future. Together, we can work to break the chains of addiction, build the skills and strategies needed for lasting recovery, and create the fulfilling, vibrant life you deserve.
+Contact us today at **+1 (240) 467-2001** or visit our website at www.imperativehs.com to learn more about our services and take the first step toward a brighter, more hopeful future. Together, we can work to break the chains of addiction, build the skills and strategies needed for lasting recovery, and create the fulfilling, vibrant life you deserve.
 
 Remember, recovery is a journey, not a destination, and at IHS, we are with you every step of the way. With help, hope, and hard work, a life free from the grip of addiction is within reach. Let us help you start your journey today.

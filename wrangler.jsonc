@@ -11,6 +11,9 @@
   "observability": {
     "enabled": true,
   },
+  // Keep variables added in the Cloudflare dashboard when deploying from this file.
+  // Without this, each deploy would reset dashboard-set plain-text variables.
+  "keep_vars": true,
   // Secrets (RESEND_API_KEY, FORM_TO_EMAIL, FORM_FROM_EMAIL, TURNSTILE_SECRET_KEY)
   // are set in the Cloudflare dashboard or with `wrangler secret put`, never here.
 }

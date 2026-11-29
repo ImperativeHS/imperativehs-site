@@ -77,6 +77,6 @@ Whether you are just beginning to navigate your loved one’s mental health chal
 
 If you are looking for guidance, support, or simply a listening ear as you support your loved one with mental illness, we encourage you to take the first step and contact us at Imperative Healthcare Services. Our warm, knowledgeable staff is here to answer your questions, provide information about our services, and help you schedule an initial consultation.
 
-To learn more or to get started, please call us at **+1 (301) 357-4794** or visit our website at www.imperativehs.com. We are here for you, and we look forward to partnering with you on your family’s journey towards mental health and well-being.
+To learn more or to get started, please call us at **+1 (240) 467-2001** or visit our website at www.imperativehs.com. We are here for you, and we look forward to partnering with you on your family’s journey towards mental health and well-being.
 
 Remember, you are not alone. With the right support and resources, your family can navigate the challenges of mental illness with resilience, hope, and love. Let us be a part of your support system – reach out to IHS today.

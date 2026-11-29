@@ -189,4 +189,4 @@ Our team of skilled clinicians offers a range of evidence-based approaches, incl
 
 If you or a loved one is struggling with bipolar disorder, we encourage you to reach out for help. At IHS, we are committed to creating a warm, welcoming, and non-judgmental space where individuals and families can feel heard, understood, and supported on their journey toward wellness.
 
-Contact us today at **+1 (301) 357-4794** or visit our website at www.imperativehs.com to learn more about our services and take the first step toward a brighter, more hopeful future. Together, we can work to build the skills, strategies, and support networks needed to live well with bipolar disorder and create the vibrant, fulfilling life you deserve.
+Contact us today at **+1 (240) 467-2001** or visit our website at www.imperativehs.com to learn more about our services and take the first step toward a brighter, more hopeful future. Together, we can work to build the skills, strategies, and support networks needed to live well with bipolar disorder and create the vibrant, fulfilling life you deserve.

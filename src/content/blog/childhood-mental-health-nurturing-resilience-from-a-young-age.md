@@ -167,6 +167,6 @@ Our compassionate team is here to answer your questions, provide guidance, and c
 
 with a specific mental health challenge, adjusting to a difficult life transition, or simply in need of extra emotional support, we are here to help.
 
-To learn more about our children’s mental health services or to schedule an initial consultation, please don’t hesitate to contact us at [**+1 (301) 357-4794**](tel:+13013574794) or visit our website at [www.imperativehs.com](/request-appointment/). Our warm and knowledgeable staff are ready to assist you and help your child take the first steps towards greater mental health and resilience.
+To learn more about our children’s mental health services or to schedule an initial consultation, please don’t hesitate to contact us at [**+1 (240) 467-2001**](tel:+12404672001) or visit our website at [www.imperativehs.com](/request-appointment/). Our warm and knowledgeable staff are ready to assist you and help your child take the first steps towards greater mental health and resilience.
 
 At IHS, we believe that every child deserves the opportunity to thrive, and we are committed to partnering with families to make that vision a reality. Together, we can nurture your child’s mental health from a young age, building the foundations for a lifetime of emotional well-being and success.

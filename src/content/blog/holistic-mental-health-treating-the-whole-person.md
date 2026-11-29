@@ -126,6 +126,6 @@ Our approach is grounded in evidence-based practices, personalized care, and a c
 
 interventions, nutritional counseling, expressive therapies, nature-based therapies, and spiritual exploration, we help individuals achieve optimal mental wellness and live their best lives.
 
-If you are ready to experience the transformative power of holistic mental health, we invite you to reach out to us today. Contact us at **+1 (301) 357-4794** or visit www.imperativehs.com to learn more and take the first step towards a brighter, more fulfilling future.
+If you are ready to experience the transformative power of holistic mental health, we invite you to reach out to us today. Contact us at **+1 (240) 467-2001** or visit www.imperativehs.com to learn more and take the first step towards a brighter, more fulfilling future.
 
 At IHS, we are committed to walking alongside you on your journey to mental wellness, providing the compassionate, comprehensive care you need to thrive. Together, we can unlock your full potential and help you build a life of joy, purpose, and meaning. Your journey to holistic mental health starts here – let us be your guide.

@@ -61,7 +61,7 @@ By employing these strategies, we aim to create a welcoming, inclusive, and affi
 
 If you or a loved one is seeking mental health care that is responsive to your unique cultural background and needs, we invite you to get started with Imperative Healthcare Services. Our compassionate, culturally competent team is here to provide the personalized care and support you need to thrive.
 
-To learn more about our services or to schedule an appointment, please call us at **+1 (301) 357-4794** or visit our website at www.imperativehs.com. Our knowledgeable staff will be happy to answer any questions you may have and help you get started on your journey to mental wellness.
+To learn more about our services or to schedule an appointment, please call us at **+1 (240) 467-2001** or visit our website at www.imperativehs.com. Our knowledgeable staff will be happy to answer any questions you may have and help you get started on your journey to mental wellness.
 
 At IHS, we believe that embracing diversity is not just a value, but a vital component of effective, equitable mental health care. We are committed to creating a safe, welcoming, and affirming space where individuals from all cultural backgrounds can receive the care they need to lead fulfilling lives.
 

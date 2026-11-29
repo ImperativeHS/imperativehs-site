@@ -72,4 +72,4 @@ Schedule a consultation to discuss your family’s unique needs or join an upcom
 
 techniques that foster thriving families. Prioritize cherished relationships today – you all deserve compassionate support.
 
-From our IHS family to yours – we’re here for you. Reach out anytime to [www.imperativehs.com](/request-appointment/) or call [301-357-4794](tel:+13013574794).
+From our IHS family to yours – we’re here for you. Reach out anytime to [www.imperativehs.com](/request-appointment/) or call [240-467-2001](tel:+12404672001).

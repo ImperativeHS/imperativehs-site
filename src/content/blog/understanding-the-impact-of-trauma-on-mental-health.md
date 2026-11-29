@@ -79,7 +79,7 @@ Our compassionate, skilled clinicians offer a safe, non-judgmental space where y
 
 adversity. Whether you are seeking individual therapy, group support, or other trauma-informed services, we are here to walk alongside you every step of the way.
 
-To learn more about our trauma-focused services or to schedule an appointment, please don’t hesitate to contact us at **+1 (301) 357-4794** or visit our website at www.imperativehs.com. We look forward to partnering with you on your path towards healing and wholeness.
+To learn more about our trauma-focused services or to schedule an appointment, please don’t hesitate to contact us at **+1 (240) 467-2001** or visit our website at www.imperativehs.com. We look forward to partnering with you on your path towards healing and wholeness.
 
 Remember, healing from trauma is possible, and you deserve to live a life of peace, joy, and fulfillment. By seeking support and prioritizing your mental health, you are taking a brave and important step toward reclaiming your life and building a brighter future.
 
