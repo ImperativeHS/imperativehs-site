@@ -15,7 +15,7 @@ highlights:
   - title: Dual diagnosis treatment
     body: Integrated care for co-occurring mental health conditions such as depression, anxiety, and trauma.
   - title: Flexible scheduling
-    body: Individual and group therapy in person or virtually, with evening and weekend availability.
+    body: Individual and group therapy in person or virtually, with Saturday appointments available.
 whoWeServe:
   - Teens and adults struggling with substance use
   - People returning from hospitalization or incarceration

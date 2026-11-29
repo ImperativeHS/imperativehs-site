@@ -50,4 +50,4 @@ Above all, our caring approach validates teen perspectives and fosters autonomy 
 
 If your teen shows withdrawal, unexpected behavioral changes, school disengagement, falling grades, secrecy with technology, or emotional outbursts, compassionate support can help prevent downstream impacts. Trust that early intervention will reduce family stress rather than amplify stigma. You know your child best – call us with any concerns.
 
-IHS licensed therapists skillfully identify issues while building teen capacities to master life’s journey. Schedule a risk-free consultation for your adolescent today at [www.imperativehs.com](/request-appointment/) or call [301-357-4794](tel:+13013574794) – brighter days ahead!
+IHS licensed therapists skillfully identify issues while building teen capacities to master life’s journey. Schedule a risk-free consultation for your adolescent today at [www.imperativehs.com](/request-appointment/) or call [240-467-2001](tel:+12404672001) – brighter days ahead!

@@ -85,7 +85,7 @@ If you or a loved one is struggling with the challenges of grief, know that you 
 
 Our skilled clinicians offer a range of services to meet the unique needs of each individual and family, including individual therapy, group support, medication management, and expressive therapies. We create a safe, non-judgmental space where you can process your feelings, develop coping strategies, and find meaning and growth in the midst of loss.
 
-To learn more about our grief support services or to schedule an appointment, please don’t hesitate to contact us at **+1 (301) 357-4794** or visit our website at www.imperativehs.com. We look forward to partnering with you on your journey towards healing and wholeness.
+To learn more about our grief support services or to schedule an appointment, please don’t hesitate to contact us at **+1 (240) 467-2001** or visit our website at www.imperativehs.com. We look forward to partnering with you on your journey towards healing and wholeness.
 
 Remember, healing from grief is a process, and there is no set timeline for “getting over” a loss. By seeking support, engaging in self-care practices, and finding ways to honor your loved one, you can gradually begin to find hope and meaning in the midst of pain.
 

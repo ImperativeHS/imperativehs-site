@@ -54,6 +54,6 @@ If you’re ready to take control of your stress and reclaim your well-being, IH
 
 Don’t let stress hold you back from living a fulfilling life. Contact IHS today to schedule a consultation with one of our experienced therapists or inquire about our upcoming stress management workshops.
 
-**Call us at [+1 (301) 357-4794](tel:+13013574794) or visit our website at** [**www.imperativehs.com**](/request-appointment/) **to learn more about our services and how we can help you manage stress and achieve your mental well-being goals.**
+**Call us at [+1 (240) 467-2001](tel:+12404672001) or visit our website at** [**www.imperativehs.com**](/request-appointment/) **to learn more about our services and how we can help you manage stress and achieve your mental well-being goals.**
 
 Remember, prioritizing your mental health is an investment in your overall well-being. IHS is dedicated to empowering you to reach your full potential and live a life free from the burden of excessive stress.

@@ -135,6 +135,6 @@ If you or a loved one has experienced trauma, know that you are not alone, and t
 
 Taking the first step can be daunting, but it is also an act of profound courage and self-compassion. By reaching out for help, you are opening the door to new possibilities for growth, healing, and transformation.
 
-We invite you to contact us today at **+1 (301) 357-4794** or visit our website at www.imperativehs.com to learn more about our services and schedule an initial consultation. Our warm and knowledgeable staff will work with you to answer any questions you may have and help you find the right fit for your unique needs and goals.
+We invite you to contact us today at **+1 (240) 467-2001** or visit our website at www.imperativehs.com to learn more about our services and schedule an initial consultation. Our warm and knowledgeable staff will work with you to answer any questions you may have and help you find the right fit for your unique needs and goals.
 
 At IHS, we believe that every individual deserves access to quality, compassionate mental health care, and we are committed to walking alongside you on your journey toward healing and wholeness. Together, we can work to break the silence surrounding trauma, build resilience and hope, and create a brighter, more vibrant future.

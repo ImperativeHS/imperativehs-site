@@ -78,4 +78,4 @@ For individuals struggling with severe depression unresponsive to psychotherapy 
 
 At IHS, our experienced psychiatrists, licensed therapists, and counselors operate as a seamless team focused wholly on your healing, resilience, and thriving. We approach each individual with deep compassion, developing customized treatment plans tailored to your distinct needs and preferences with no judgment – just sincere support. You drive the process each step of the way.
 
-If depression feels relentless and you’re struggling to stay afloat alone, our caring, professional team is here for you. Take the first step to reclaim joy by scheduling a visit with IHS at www.imperativehs.com or calling +1 (301) 357-4794. Your happiness matters – let’s shine a light on depression together.
+If depression feels relentless and you’re struggling to stay afloat alone, our caring, professional team is here for you. Take the first step to reclaim joy by scheduling a visit with IHS at www.imperativehs.com or calling +1 (240) 467-2001. Your happiness matters – let’s shine a light on depression together.

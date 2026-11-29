@@ -81,6 +81,6 @@ At Imperative Healthcare Services, we recognize that navigating life’s transit
 
 Whether you are facing a relationship change, a career transition, a health challenge, or any other significant life event, our team at IHS is here to provide the guidance, tools, and resources you need to thrive. We offer a safe, non-judgmental space where you can process your experiences, develop new coping strategies, and work towards your goals for mental health and well-being.
 
-If you are ready to take the first step towards navigating life’s transitions with greater ease and confidence, we invite you to contact us today at **+1 (301) 357-4794** or visit www.imperativehs.com to learn more about how we can support you on your journey.
+If you are ready to take the first step towards navigating life’s transitions with greater ease and confidence, we invite you to contact us today at **+1 (240) 467-2001** or visit www.imperativehs.com to learn more about how we can support you on your journey.
 
 Remember, seeking help is a sign of strength, not weakness. At Imperative Healthcare Services, we are here to empower you with the resources and support you need to navigate life’s changes and build the fulfilling, vibrant life you deserve.

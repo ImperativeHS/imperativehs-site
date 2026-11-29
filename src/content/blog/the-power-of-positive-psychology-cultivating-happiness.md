@@ -68,7 +68,7 @@ At IHS, we believe that everyone deserves to live a happy, fulfilling life. We�
 
 If you’re ready to experience the power of positive psychology and cultivate more happiness in your life, we invite you to take the first step and reach out to Imperative Healthcare Services. Our compassionate, skilled team is here to support you on your journey towards greater well-being and fulfillment.
 
-To learn more about our services or to schedule an appointment, please don’t hesitate to contact us at **+1 (301) 357-4794** or visit our website at www.imperativehs.com. We look forward to partnering with you and helping you unlock your full potential for happiness and success.
+To learn more about our services or to schedule an appointment, please don’t hesitate to contact us at **+1 (240) 467-2001** or visit our website at www.imperativehs.com. We look forward to partnering with you and helping you unlock your full potential for happiness and success.
 
 Remember, cultivating happiness is not a destination, but a lifelong journey. By incorporating positive psychology practices into your daily life and seeking support
 

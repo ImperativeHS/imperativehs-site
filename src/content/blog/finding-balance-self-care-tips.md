@@ -69,6 +69,6 @@ Remember, self-care is an ongoing journey, not a destination. By incorporating t
 
 Contact IHS today to schedule a consultation with one of our experienced therapists or inquire about our upcoming workshops and support groups. We’re here to support you every step of the way.
 
-**Call us at [+1 (301) 357-4794](tel:+13013574794) or visit our website at** [**https://www.imperativehs.com**](/request-appointment/) **to learn more about how we can support your mental health and well-being through self-care.**
+**Call us at [+1 (240) 467-2001](tel:+12404672001) or visit our website at** [**https://www.imperativehs.com**](/request-appointment/) **to learn more about how we can support your mental health and well-being through self-care.**
 
 Remember, prioritizing your well-being is not an act of selfishness, but an investment in your overall health and happiness. By taking care of yourself, you’re better equipped to navigate life’s challenges, nurture meaningful relationships, and live a life filled with purpose and fulfillment.

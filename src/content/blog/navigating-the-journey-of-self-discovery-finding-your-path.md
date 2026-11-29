@@ -74,7 +74,7 @@ If you’re ready to embark on the journey of self-discovery and find your uniqu
 
 Whether you’re seeking individual therapy, group support, or other resources for self-exploration, we are here to help. We offer a range of services designed to meet the unique needs and preferences of each individual, including in-person and telehealth options for convenience and accessibility.
 
-To learn more about our self-discovery services or to schedule an appointment, please don’t hesitate to contact us at **+1 (301) 357-4794** or visit our website at www.imperativehs.com. We look forward to supporting you on your journey towards greater self-awareness, authenticity, and fulfillment.
+To learn more about our self-discovery services or to schedule an appointment, please don’t hesitate to contact us at **+1 (240) 467-2001** or visit our website at www.imperativehs.com. We look forward to supporting you on your journey towards greater self-awareness, authenticity, and fulfillment.
 
 Remember, the journey of self-discovery is a lifelong process, full of twists, turns, and unexpected discoveries. By embracing the process with curiosity, compassion, and courage, you can unlock your full potential and find your unique path in life.
 

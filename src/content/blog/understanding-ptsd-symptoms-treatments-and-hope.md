@@ -163,4 +163,4 @@ Our skilled clinicians offer a range of evidence-based treatments, including psy
 
 If you or a loved one is struggling with PTSD, we encourage you to reach out for help. At IHS, we are committed to providing the expert guidance, compassionate support, and powerful tools you need to reclaim your life and build a brighter future.
 
-Contact us today at **+1 (301) 357-4794** or visit www.imperativehs.com to learn more about our PTSD treatment services and take the first step on your journey to healing. Remember, you don’t have to face this challenge alone. At IHS, we are here to support you every step of the way, offering hope, help, and the path to a life free from the grip of trauma.
+Contact us today at **+1 (240) 467-2001** or visit www.imperativehs.com to learn more about our PTSD treatment services and take the first step on your journey to healing. Remember, you don’t have to face this challenge alone. At IHS, we are here to support you every step of the way, offering hope, help, and the path to a life free from the grip of trauma.

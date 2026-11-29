@@ -144,4 +144,4 @@ Our skilled clinicians offer a range of evidence-based approaches, including cog
 
 If you or a loved one is struggling with anxiety, we encourage you to reach out for help. At IHS, we are committed to creating a warm, welcoming, and non-judgmental environment where individuals and families can feel safe, heard, and supported on their journey toward greater emotional well-being.
 
-Contact us today at [**+1 (301) 357-4794**](tel:+13013574794) or visit our website at [www.imperativehs.com](/request-appointment/) to learn more about our services and take the first step toward a brighter, more fulfilling future. Together, we can work to overcome anxiety and build the resilience, confidence, and vitality needed to thrive.
+Contact us today at [**+1 (240) 467-2001**](tel:+12404672001) or visit our website at [www.imperativehs.com](/request-appointment/) to learn more about our services and take the first step toward a brighter, more fulfilling future. Together, we can work to overcome anxiety and build the resilience, confidence, and vitality needed to thrive.

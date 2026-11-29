@@ -38,7 +38,6 @@ export const BEST_TIME_OPTIONS = [
   { value: 'any', label: 'Any time' },
   { value: 'morning', label: 'Morning' },
   { value: 'afternoon', label: 'Afternoon' },
-  { value: 'evening', label: 'Evening' },
 ] as const satisfies Option[];
 
 // Single-line fields may not contain line breaks or other control characters.

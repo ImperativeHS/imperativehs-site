@@ -84,7 +84,7 @@ At IHS, we are committed to helping individuals unlock the full potential of med
 
 If you or a loved one is considering medication as part of your mental health treatment, or if you are seeking to optimize your current medication regimen, we invite you to take the first step and reach out to Imperative Healthcare Services. Our compassionate, skilled team of psychiatrists and psychiatric nurse practitioners is here to provide the expert guidance and support you need to unlock the power of medication management in your mental health journey.
 
-To learn more about our medication management services or to schedule an initial consultation, please don’t hesitate to contact us at **+1 (301) 357-4794** or visit our website at www.imperativehs.com. We look forward to partnering with you and helping you achieve your goals for mental wellness and overall quality of life.
+To learn more about our medication management services or to schedule an initial consultation, please don’t hesitate to contact us at **+1 (240) 467-2001** or visit our website at www.imperativehs.com. We look forward to partnering with you and helping you achieve your goals for mental wellness and overall quality of life.
 
 Remember, effective medication management is a journey, not a destination. It requires ongoing collaboration, communication, and adjustment to ensure that you are receiving the maximum benefit from your treatment. At IHS, we are committed to being your partner and guide every step of the way, providing the personalized, evidence-based care you need to thrive.
 

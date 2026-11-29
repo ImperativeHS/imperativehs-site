@@ -100,7 +100,7 @@ If you or a loved one is struggling with communication in relationships, know th
 
 Taking the first step towards improving communication can be challenging, but it is also an act of courage and self-care. By reaching out for support, you are investing in your relationships and overall well-being.
 
-At IHS, we make it easy to get started. Simply give us a call at +1 (301) 357-4794 or visit our website at www.imperativehs.com to learn more about our services and schedule a consultation. Our compassionate and knowledgeable staff will work with you to answer any questions and help you find the right fit for your needs.
+At IHS, we make it easy to get started. Simply give us a call at +1 (240) 467-2001 or visit our website at www.imperativehs.com to learn more about our services and schedule a consultation. Our compassionate and knowledgeable staff will work with you to answer any questions and help you find the right fit for your needs.
 
 ## Conclusion
 
@@ -108,6 +108,6 @@ At Imperative Healthcare Services, we believe that effective communication is th
 
 Whether you are seeking to improve communication in your family, romantic relationship, or friendships, our team at IHS is here to support you every step of the way. We provide a safe, non-judgmental space where you can explore your thoughts, feelings, and experiences, while developing the skills and strategies necessary for effective communication.
 
-If you are ready to take the first step towards building healthier, more fulfilling relationships, we invite you to contact us today at **+1 (301) 357-4794** or visit www.imperativehs.com to learn more about how we can support you on your journey.
+If you are ready to take the first step towards building healthier, more fulfilling relationships, we invite you to contact us today at **+1 (240) 467-2001** or visit www.imperativehs.com to learn more about how we can support you on your journey.
 
 Remember, investing in your communication skills is an investment in your relationships and overall well-being. At Imperative Healthcare Services, we are here to help you build the strong, positive connections you deserve.

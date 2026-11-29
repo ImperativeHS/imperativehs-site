@@ -88,7 +88,7 @@ Each small step towards improved well-being builds upon the last, strengthening 
 
 We all need support sometimes. Asking for help takes courage but you don’t need to find that courage overnight.
 
-If you feel ready to take the first step, know that our caring, compassionate team is here. Don’t hesitate to reach out to Imperative Healthcare Services today at [+1 (301) 357-4794](tel:+13013574794) or through our website at [www.imperativehs.com](/request-appointment/).
+If you feel ready to take the first step, know that our caring, compassionate team is here. Don’t hesitate to reach out to Imperative Healthcare Services today at [+1 (240) 467-2001](tel:+12404672001) or through our website at [www.imperativehs.com](/request-appointment/).
 
 The journey to wellness looks different for all, but you deserve compassionate, personalized support each step of the way. Our experts leverage the latest evidence-based treatment options tailored to your needs and preferences, all within a welcoming, judgment-free environment.
 

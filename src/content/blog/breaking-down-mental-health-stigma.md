@@ -50,4 +50,4 @@ Stand up against stereotyping entertainment. Vote for leaders prioritizing menta
 
 If you or a loved one feel hopeless, have endured shame, or want a purpose to find your voice amidst stigma’s noise, know you have allies. Let’s walk in light creating the cultures of belonging, resilience, and healthcare access we all deserve – reach out to IHS today.
 
-From our IHS family to yours – we’re here for you. Reach out anytime to [www.imperativehs.com](/request-appointment/) or call [301-357-4794](tel:+13013574794).
+From our IHS family to yours – we’re here for you. Reach out anytime to [www.imperativehs.com](/request-appointment/) or call [240-467-2001](tel:+12404672001).
